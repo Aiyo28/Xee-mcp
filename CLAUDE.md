@@ -7,7 +7,7 @@
 - **What:** MCP server for X (Twitter) — search + read only. Naming: X + See = Xee.
 - **Stack:** Python 3.11+, `mcp` SDK, `twikit` for cookie-based scrape, `uv` for deps.
 - **Out of scope:** posting, DMs, likes, retweets. If asked to add posting, push back — that's a separate repo (different threat model, different audit surface).
-- **Tag:** `[OSS]` per `~/.claude/CLAUDE-current.md` Path B. Donation-only (paypal.me/aiyo28). No paid tiers ever.
+- **Tag:** `[OSS]` per `~/.claude/CLAUDE.md` § Project Path Gate, Path B. Donation-only (paypal.me/aiyo28). No paid tiers ever.
 
 ## Critical gotchas
 
