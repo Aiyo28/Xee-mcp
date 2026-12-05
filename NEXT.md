@@ -5,7 +5,7 @@
 **Status (2026-11-09):** ⏸️ Paused ([D]#5328, resume with Yzel's OSS block). master `052bbb4`, pushed. Read tools still blocked upstream (twikit).
 
 ## Continue
-1. Spec: `docs/specs/CROSSBAR_STEALS_SPEC.md`. Slices 3 (failure results) + 4 (`xee-mcp config`) done in `052bbb4`.
+1. Spec: `~/Documents/Developer/knowledge-os/Specs/Xee-mcp/CROSSBAR_STEALS_SPEC.md`. Slices 3 (failure results) + 4 (`xee-mcp config`) done in `052bbb4`.
 2. Next: slice 1, a live `api-anything call` spike with your cookies, then `/decide` (swap the backend vs archive). Unblocks 2 → 5 → 6.
 
 ## Decide
